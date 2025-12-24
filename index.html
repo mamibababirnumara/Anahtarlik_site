@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>3D Baskı Anahtarlık Modelleri</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f2f2f2;
+}
+header{
+    background:#111;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+.container{
+    padding:20px;
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap:20px;
+}
+.card{
+    background:white;
+    border-radius:12px;
+    padding:15px;
+    text-align:center;
+}
+.card img{
+    width:100%;
+    border-radius:10px;
+}
+.price{
+    font-size:18px;
+    margin:10px 0;
+}
+button{
+    background:#25D366;
+    border:none;
+    color:white;
+    padding:12px;
+    width:100%;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>3D Baskı Anahtarlık Modelleri</h1>
+    <p>Hazır Ürün – Dayanıklı – Uygun Fiyat</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <img src="images/model1.jpg">
+        <h3>Model 1</h3>
+        <p class="price">79 TL</p>
+        <button onclick="siparis('Model 1')">WhatsApp’tan Sipariş Ver</button>
+    </div>
+
+    <div class="card">
+        <img src="images/model2.jpg">
+        <h3>Model 2</h3>
+        <p class="price">89 TL</p>
+        <button onclick="siparis('Model 2')">WhatsApp’tan Sipariş Ver</button>
+    </div>
+
+    <div class="card">
+        <img src="images/model3.jpg">
+        <h3>Model 3</h3>
+        <p class="price">99 TL</p>
+        <button onclick="siparis('Model 3')">WhatsApp’tan Sipariş Ver</button>
+    </div>
+
+</div>
+
+<script>
+function siparis(model){
+    const telefon = "905411139531"; // BURAYA NUMARANI YAZ
+    const mesaj = "Merhaba, " + model + " anahtarlık modelinden sipariş vermek istiyorum.";
+    const url = "https://wa.me/" + telefon + "?text=" + encodeURIComponent(mesaj);
+    window.open(url, "_blank");
+}
+</script>
+
+</body>
+</html>
